@@ -1,2 +1,88 @@
-# us-scientist-salaries
-What 627 US universities, institutes and companies pay postdocs, scientists and professors, from 84,191 visa wage filings (H-1B LCA). CSV and JSON.
+# What US universities, institutes and companies pay scientists: 627 employers
+
+US employers must state a wage to the Department of Labor when they ask for a work visa (H-1B, H-1B1 or E-3). This dataset reads those filings for research and teaching jobs and gives the middle pay of each job at each employer, from postdoc to full professor and from associate scientist to director.
+
+**Filings of October 2023 to 2026-09-23** · 84,191 filings · 627 employers · middle pay in 2026: postdoc $70,000, assistant professor $100,000, scientist at a company $104,337
+
+| File | What it holds |
+|---|---|
+| [`data/pay-by-employer.csv`](data/pay-by-employer.csv) / [`json`](data/pay-by-employer.json) | One row per employer and job: middle pay, lower and upper quarter, filings by year, new hires, and the local price level (US = 100) |
+| [`data/pay-by-job.csv`](data/pay-by-job.csv) / [`json`](data/pay-by-job.json) | Each job in the whole country, by year |
+| [`data/assistant-professors-by-field.csv`](data/assistant-professors-by-field.csv) / [`json`](data/assistant-professors-by-field.json) | Assistant professors' pay by teaching field |
+| [`data/requests-by-month.csv`](data/requests-by-month.csv) / [`json`](data/requests-by-month.json) | Visa requests by the month they were filed: new hires and all, for postdocs, assistant professors and universities as a whole |
+
+Years are the government's: 2026 is October 2025 to September 2026.
+
+## Postdoc pay at the 40 employers that file most
+
+| Employer | Middle postdoc pay | After local prices |
+|---|---|---|
+| [Oak Ridge National Laboratory](https://labweave.co/salaries/oak-ridge-national-laboratory) | $88,034 | $93,653 |
+| [Weill Cornell Medicine](https://labweave.co/salaries/weill-cornell-medicine) | $81,568 | $71,929 |
+| [Howard Hughes Medical Institute](https://labweave.co/salaries/howard-hughes-medical-institute) | $81,149 | $75,208 |
+| [UC Berkeley](https://labweave.co/salaries/uc-berkeley) | $80,800 | $69,595 |
+| [NYU Grossman School of Medicine](https://labweave.co/salaries/nyu-grossman-school-of-medicine) | $80,000 | $70,485 |
+| [UC San Francisco](https://labweave.co/salaries/uc-san-francisco) | $79,881 | $68,863 |
+| [Stanford University](https://labweave.co/salaries/stanford-university) | $79,802 | $70,621 |
+| [UC San Diego](https://labweave.co/salaries/uc-san-diego) | $79,727 | $70,492 |
+| [UC Davis](https://labweave.co/salaries/uc-davis) | $79,727 | $72,810 |
+| [University of Washington](https://labweave.co/salaries/university-of-washington) | $78,050 | $69,812 |
+| [UCLA](https://labweave.co/salaries/ucla) | $77,104 | $69,214 |
+| [UC Santa Barbara](https://labweave.co/salaries/uc-santa-barbara) | $77,030 | $69,147 |
+| [Columbia University](https://labweave.co/salaries/columbia-university) | $74,263 | $65,545 |
+| [Harvard University](https://labweave.co/salaries/harvard-university) | $74,000 | $68,709 |
+| [Massachusetts Institute of Technology](https://labweave.co/salaries/massachusetts-institute-of-technology) | $73,308 | $68,067 |
+| [Argonne National Laboratory](https://labweave.co/salaries/argonne-national-laboratory) | $72,879 | $70,551 |
+| [St. Jude Children's Research Hospital](https://labweave.co/salaries/st-jude-childrens-research-hospital) | $72,529 | $77,654 |
+| [MD Anderson Cancer Center](https://labweave.co/salaries/md-anderson-cancer-center) | $72,000 | $72,948 |
+| [University of Maryland, College Park](https://labweave.co/salaries/university-of-maryland-college-park) | $70,700 | $65,890 |
+| [Cornell University](https://labweave.co/salaries/cornell-university) | $70,450 | $67,416 |
+| [University of Pennsylvania](https://labweave.co/salaries/university-of-pennsylvania) | $70,390 | $69,078 |
+| [Johns Hopkins University](https://labweave.co/salaries/johns-hopkins-university) | $70,344 | $67,638 |
+| [Yale University](https://labweave.co/salaries/yale-university) | $70,000 | $66,730 |
+| [Duke University](https://labweave.co/salaries/duke-university) | $69,104 | $72,588 |
+| [Rutgers University](https://labweave.co/salaries/rutgers-university) | $68,000 | $60,230 |
+| [University of Chicago](https://labweave.co/salaries/university-of-chicago) | $67,829 | $65,599 |
+| [UT Southwestern Medical Center](https://labweave.co/salaries/ut-southwestern-medical-center) | $67,824 | $66,429 |
+| [Emory University](https://labweave.co/salaries/emory-university) | $67,824 | $68,096 |
+| [Princeton University](https://labweave.co/salaries/princeton-university) | $67,785 | $64,928 |
+| [Baylor College of Medicine](https://labweave.co/salaries/baylor-college-of-medicine) | $66,492 | $67,368 |
+| [University of Michigan](https://labweave.co/salaries/university-of-michigan) | $65,640 | $65,574 |
+| [University of Pittsburgh](https://labweave.co/salaries/university-of-pittsburgh) | $65,528 | $68,688 |
+| [Carnegie Mellon University](https://labweave.co/salaries/carnegie-mellon-university) | $65,499 | $68,585 |
+| [Northwestern University](https://labweave.co/salaries/northwestern-university) | $64,380 | $62,263 |
+| [Washington University in St. Louis](https://labweave.co/salaries/washington-university-in-st-louis) | $64,380 | $68,856 |
+| [Ohio State University](https://labweave.co/salaries/ohio-state-university) | $63,900 | $67,548 |
+| [Indiana University Indianapolis](https://labweave.co/salaries/indiana-university-indianapolis) | $63,480 | $67,175 |
+| [University of Minnesota](https://labweave.co/salaries/university-of-minnesota) | $62,962 | $61,307 |
+| [Purdue University](https://labweave.co/salaries/purdue-university) | $60,000 | $64,725 |
+| [Texas A&M University](https://labweave.co/salaries/texas-a-and-m-university) | $57,600 | $62,677 |
+
+[Find any employer](https://labweave.co/salaries), or see [postdoc salaries at 63 universities](https://labweave.co/blog/postdoc-salary-by-university).
+
+## 39% fewer requests for new professors
+
+From November 2025 to August 2026, employers filed 2,547 requests for newly hired assistant professors, against 4,161 in the same months a year before. For new postdocs and research fellows it was 3,223 against 3,770. [What changed, by month, field and state](https://labweave.co/blog/h1b-fee-new-professors-postdocs), and [who asks for visas for scientists](https://labweave.co/salaries/h1b).
+
+## How it was made
+
+- The filings are the labor condition applications in the [disclosure files of the US Department of Labor](https://www.dol.gov/agencies/eta/foreign-labor/performance). Certified, full-time ones are counted. Where a filing states a range of pay, the lowest is taken.
+- The job comes from the title on the filing. Physicians, software jobs and school teachers are left out.
+- The middle is the median over the last year. Where that has fewer than five filings, it is taken over two or three years; `years_pooled` says which.
+- One tax number can cover several campuses. Those are split by the campus the filing names, or its city.
+- Local prices are the 2025 regional price parities of the [Bureau of Economic Analysis](https://www.bea.gov/data/prices-inflation/regional-price-parities-state-and-metro-area).
+
+## What it can't tell you
+
+- People who need no visa are not in it, nor a stipend paid as a fellowship. The law asks an employer to pay a visa holder at least what it pays others with the same experience in the same job.
+- Bonuses, shares and benefits are not in it.
+- A filing is a request, not a hire: some lead to none, and one person can need several.
+- It names no person.
+
+A number that looks wrong is worth an issue here.
+
+## Cite and license
+
+Labweave. *What US universities, institutes and companies pay scientists* [Data set]. https://labweave.co/salaries
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it for anything, name Labweave and the US Department of Labor. The filings themselves are public records of the US government. Labweave is not connected to it, nor to any employer here.

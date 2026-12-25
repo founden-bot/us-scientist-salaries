@@ -1,0 +1,219 @@
+[
+ {
+  "field": "Business",
+  "middle_pay_usd": 145000,
+  "lower_quarter_usd": 114000,
+  "upper_quarter_usd": 191503,
+  "filings_in_two_years": 2129
+ },
+ {
+  "field": "Law",
+  "middle_pay_usd": 143463,
+  "lower_quarter_usd": 110000,
+  "upper_quarter_usd": 165000,
+  "filings_in_two_years": 61
+ },
+ {
+  "field": "Health sciences",
+  "middle_pay_usd": 136763,
+  "lower_quarter_usd": 100000,
+  "upper_quarter_usd": 237000,
+  "filings_in_two_years": 2217
+ },
+ {
+  "field": "Economics",
+  "middle_pay_usd": 117000,
+  "lower_quarter_usd": 93000,
+  "upper_quarter_usd": 152145,
+  "filings_in_two_years": 689
+ },
+ {
+  "field": "Computer science",
+  "middle_pay_usd": 112000,
+  "lower_quarter_usd": 92716,
+  "upper_quarter_usd": 130916,
+  "filings_in_two_years": 1697
+ },
+ {
+  "field": "Engineering",
+  "middle_pay_usd": 102500,
+  "lower_quarter_usd": 90000,
+  "upper_quarter_usd": 113012,
+  "filings_in_two_years": 2005
+ },
+ {
+  "field": "Earth and space sciences",
+  "middle_pay_usd": 100000,
+  "lower_quarter_usd": 83873,
+  "upper_quarter_usd": 113850,
+  "filings_in_two_years": 178
+ },
+ {
+  "field": "Nursing",
+  "middle_pay_usd": 96333,
+  "lower_quarter_usd": 90057,
+  "upper_quarter_usd": 105258,
+  "filings_in_two_years": 74
+ },
+ {
+  "field": "Biology",
+  "middle_pay_usd": 95002,
+  "lower_quarter_usd": 76406,
+  "upper_quarter_usd": 115240,
+  "filings_in_two_years": 626
+ },
+ {
+  "field": "Physics",
+  "middle_pay_usd": 94500,
+  "lower_quarter_usd": 77420,
+  "upper_quarter_usd": 108150,
+  "filings_in_two_years": 341
+ },
+ {
+  "field": "Mathematics",
+  "middle_pay_usd": 93289,
+  "lower_quarter_usd": 73225,
+  "upper_quarter_usd": 115000,
+  "filings_in_two_years": 1045
+ },
+ {
+  "field": "Agricultural sciences",
+  "middle_pay_usd": 93288,
+  "lower_quarter_usd": 80000,
+  "upper_quarter_usd": 98663,
+  "filings_in_two_years": 289
+ },
+ {
+  "field": "Anthropology and archaeology",
+  "middle_pay_usd": 91000,
+  "lower_quarter_usd": 79869,
+  "upper_quarter_usd": 100000,
+  "filings_in_two_years": 92
+ },
+ {
+  "field": "Environmental science",
+  "middle_pay_usd": 90000,
+  "lower_quarter_usd": 77331,
+  "upper_quarter_usd": 106350,
+  "filings_in_two_years": 128
+ },
+ {
+  "field": "Political science",
+  "middle_pay_usd": 87500,
+  "lower_quarter_usd": 72035,
+  "upper_quarter_usd": 102009,
+  "filings_in_two_years": 327
+ },
+ {
+  "field": "Forestry and conservation",
+  "middle_pay_usd": 87020,
+  "lower_quarter_usd": 74497,
+  "upper_quarter_usd": 97320,
+  "filings_in_two_years": 28
+ },
+ {
+  "field": "History",
+  "middle_pay_usd": 85184,
+  "lower_quarter_usd": 70697,
+  "upper_quarter_usd": 100000,
+  "filings_in_two_years": 182
+ },
+ {
+  "field": "Architecture",
+  "middle_pay_usd": 85000,
+  "lower_quarter_usd": 77000,
+  "upper_quarter_usd": 91777,
+  "filings_in_two_years": 224
+ },
+ {
+  "field": "Area and ethnic studies",
+  "middle_pay_usd": 84906,
+  "lower_quarter_usd": 74779,
+  "upper_quarter_usd": 95304,
+  "filings_in_two_years": 155
+ },
+ {
+  "field": "Chemistry",
+  "middle_pay_usd": 83000,
+  "lower_quarter_usd": 68000,
+  "upper_quarter_usd": 100000,
+  "filings_in_two_years": 353
+ },
+ {
+  "field": "Geography",
+  "middle_pay_usd": 82344,
+  "lower_quarter_usd": 71721,
+  "upper_quarter_usd": 93000,
+  "filings_in_two_years": 100
+ },
+ {
+  "field": "Philosophy and religion",
+  "middle_pay_usd": 82279,
+  "lower_quarter_usd": 68335,
+  "upper_quarter_usd": 96380,
+  "filings_in_two_years": 194
+ },
+ {
+  "field": "Sociology",
+  "middle_pay_usd": 81632,
+  "lower_quarter_usd": 69156,
+  "upper_quarter_usd": 94490,
+  "filings_in_two_years": 112
+ },
+ {
+  "field": "Social work",
+  "middle_pay_usd": 80000,
+  "lower_quarter_usd": 70190,
+  "upper_quarter_usd": 85816,
+  "filings_in_two_years": 83
+ },
+ {
+  "field": "Psychology",
+  "middle_pay_usd": 79362,
+  "lower_quarter_usd": 68767,
+  "upper_quarter_usd": 95000,
+  "filings_in_two_years": 303
+ },
+ {
+  "field": "English",
+  "middle_pay_usd": 77000,
+  "lower_quarter_usd": 65000,
+  "upper_quarter_usd": 90000,
+  "filings_in_two_years": 217
+ },
+ {
+  "field": "Communications",
+  "middle_pay_usd": 76800,
+  "lower_quarter_usd": 67135,
+  "upper_quarter_usd": 87451,
+  "filings_in_two_years": 359
+ },
+ {
+  "field": "Foreign languages",
+  "middle_pay_usd": 76254,
+  "lower_quarter_usd": 64150,
+  "upper_quarter_usd": 88000,
+  "filings_in_two_years": 368
+ },
+ {
+  "field": "Education",
+  "middle_pay_usd": 75000,
+  "lower_quarter_usd": 66364,
+  "upper_quarter_usd": 83839,
+  "filings_in_two_years": 328
+ },
+ {
+  "field": "Criminal justice",
+  "middle_pay_usd": 75000,
+  "lower_quarter_usd": 65000,
+  "upper_quarter_usd": 80000,
+  "filings_in_two_years": 57
+ },
+ {
+  "field": "Art, drama and music",
+  "middle_pay_usd": 72000,
+  "lower_quarter_usd": 64000,
+  "upper_quarter_usd": 82700,
+  "filings_in_two_years": 402
+ }
+]
