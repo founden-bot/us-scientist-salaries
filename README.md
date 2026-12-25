@@ -83,6 +83,6 @@ A number that looks wrong is worth an issue here.
 
 ## Cite and license
 
-Labweave. *What US universities, institutes and companies pay scientists* [Data set]. https://labweave.co/salaries
+Labweave. *What US universities, institutes and companies pay scientists* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25621608](https://doi.org/10.5281/zenodo.25621608)
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it for anything, name Labweave and the US Department of Labor. The filings themselves are public records of the US government. Labweave is not connected to it, nor to any employer here.
