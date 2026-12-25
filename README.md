@@ -86,3 +86,10 @@ A number that looks wrong is worth an issue here.
 Labweave. *What US universities, institutes and companies pay scientists* [Data set]. Zenodo. [https://doi.org/10.5281/zenodo.25621608](https://doi.org/10.5281/zenodo.25621608)
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): use it for anything, name Labweave and the US Department of Labor. The filings themselves are public records of the US government. Labweave is not connected to it, nor to any employer here.
+
+## Related Labweave open data and registries
+
+- [Compare labs across 44 experiments (pricing, turnaround, accepted samples)](https://labweave.co/labs/compare)
+- [Q1 2027 Lab Pricing Summary (Zenodo DOI 10.5281/zenodo.25637917)](https://doi.org/10.5281/zenodo.25637917)
+- [ELIXIR bio.tools Lab Comparator (labweave_lab_comparator)](https://bio.tools/labweave_lab_comparator)
+- [FAIRsharing open database record (9566)](https://fairsharing.org/9566)
