@@ -4,6 +4,16 @@ US employers must state a wage to the Department of Labor when they ask for a wo
 
 **Filings of October 2023 to 2026-09-23** · 84,191 filings · 627 employers · middle pay in 2026: postdoc $70,000, assistant professor $100,000, scientist at a company $104,337
 
+## Compare two PhD or postdoc offers
+
+[Download the free Excel worksheet](https://github.com/founden-bot/us-scientist-salaries/raw/refs/heads/main/lab-offers.xlsx)
+
+Enter each offer’s guaranteed pay, paid months, rent and fees. A nine-month payment schedule still leaves twelve months of housing costs. The worksheet shows the first-year balance and what to set aside per paid month to cover bills in the gaps. Use one currency. No automatic tax deductions. What you type stays in your copy.
+
+The second sheet lists US postdoc pay at 259 employers. These are annual wages from visa filings, separate from your offer and from PhD stipends.
+
+[Track applications, deadlines and interviews](https://labweave.co/labs/join/tracker?utm_source=github&utm_medium=dataset&utm_campaign=compare_lab_offers) · [Compare postdoc pay by employer](https://labweave.co/salaries/postdoc?utm_source=github&utm_medium=dataset&utm_campaign=compare_lab_offers)
+
 | File | What it holds |
 |---|---|
 | [`data/pay-by-employer.csv`](data/pay-by-employer.csv) / [`json`](data/pay-by-employer.json) | One row per employer and job: middle pay, lower and upper quarter, filings by year, new hires, and the local price level (US = 100) |
