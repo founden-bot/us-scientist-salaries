@@ -8,6 +8,8 @@ US employers must state a wage to the Department of Labor when they ask for a wo
 
 [Download the blank Excel planner](https://github.com/founden-bot/us-scientist-salaries/raw/refs/heads/main/application-plan.xlsx) · [Find labs by field](https://labweave.co/labs/join?utm_source=github&utm_medium=worksheet&utm_campaign=application_plan)
 
+[Plan in your browser and save a calendar](https://labweave.co/labs/join/application-plan?utm_source=github&utm_medium=worksheet&utm_campaign=application_plan) if you prefer to work without Excel. Add your own programs or start with your lab picks. Save your file before leaving the page. No account is needed.
+
 Choose a submission target for each of up to four programs. Check the official cutoff and time zone first. Put the name in column A and the target date in B. Columns C to E suggest when to ask for references, draft the application and check documents. Change the target to move all three dates together.
 
 If two deadlines are close, try moving one submission a week earlier and see how that changes the work for the people writing your references. The suggested dates are planning aids. A program can set a separate deadline for letters.
