@@ -4,6 +4,8 @@ A 15-minute activity for a graduate school advising session, research seminar or
 
 [Download the Excel worksheet](https://github.com/founden-bot/us-scientist-salaries/raw/refs/heads/main/application-plan.xlsx) and open it in a spreadsheet program. No registration or macros are needed. You can also do the exercise on paper.
 
+**Using a phone or working without Excel?** [Make a schedule in your browser](https://labweave.co/labs/join/application-plan?utm_source=advising_activity&utm_medium=exercise&utm_campaign=application_plan). Under “Your own lab or program”, enter “Program A” and choose **Add**. Repeat for “Program B”. Set a target date for each one and read **What to do next**. Keep the notes requested in column F on paper. Use **Save calendar** only for dates you want in your own calendar.
+
 ## 1. Find the dates that matter
 
 Take two calls for applications. If you haven't chosen a lab, [compare research groups by field](https://labweave.co/labs/join?utm_source=advising_activity&utm_medium=worksheet&utm_campaign=application_plan) to identify groups to investigate. Confirm openings and dates in the current instructions for each program.
@@ -34,6 +36,13 @@ In column F write your next action. Include the documents you will send with the
 
 Ask learners to explain how they would respond if an application portal released the reference link only after submission. A good plan identifies the earliest binding cutoff, checks the portal rules and leaves the referee enough time after an invitation arrives. Moving a personal target alone cannot change an institution's deadline.
 
-For a quick check, moving one target seven days earlier should move its three preparation dates seven days earlier, unless they hit the worksheet's start date. The other row should stay unchanged. Ask for the reasoning and let learners keep their application lists private.
+<details>
+<summary>Check the schedule and discuss the letters</summary>
+
+Count today as day 0. For a submission on day 35, the worksheet suggests asking for references on day 14, drafting on day 21 and checking documents on day 33. Moving the first target to day 28 moves those tasks to days 7, 14 and 26. The second application still has tasks on days 21, 28 and 40 before submission on day 42.
+
+Suppose the referee is away from day 22 through day 35 and the first letter is due on day 35. A portal that sends the invitation only after submission on day 28 gives the referee no working time before the cutoff. Ask the referee to agree on a date before they leave. Check whether you can request the letter early, submit early enough for them to respond or arrange another referee. Tell the referee about both applications together.
+
+</details>
 
 Activity and worksheet by Labweave. You may reuse and adapt them with credit under [CC BY 4.0](../LICENSE). The license covers this activity and the blank worksheet. It does not cover material on the sites that the activity links to.
