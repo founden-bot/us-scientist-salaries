@@ -4,6 +4,16 @@ US employers must state a wage to the Department of Labor when they ask for a wo
 
 **Filings of October 2023 to 2026-09-23** · 84,191 filings · 627 employers · middle pay in 2026: postdoc $70,000, assistant professor $100,000, scientist at a company $104,337
 
+## Plan PhD and postdoc applications
+
+[Download the blank Excel planner](https://github.com/founden-bot/us-scientist-salaries/raw/refs/heads/main/application-plan.xlsx) · [Find labs by field](https://labweave.co/labs/join?utm_source=github&utm_medium=worksheet&utm_campaign=application_plan)
+
+Choose a submission target for each of up to four programs. Check the official cutoff and time zone first. Put the name in column A and the target date in B. Columns C to E suggest when to ask for references, draft the application and check documents. Change the target to move all three dates together.
+
+If two deadlines are close, try moving one submission a week earlier and see how that changes the work for the people writing your references. The suggested dates are planning aids. A program can set a separate deadline for letters.
+
+The file works offline. There are no macros or sign-ups. Give collaborators a blank copy so the names and dates you enter stay in your own file.
+
 ## Compare two PhD or postdoc offers
 
 [Download the free Excel worksheet](https://github.com/founden-bot/us-scientist-salaries/raw/refs/heads/main/lab-offers.xlsx)
