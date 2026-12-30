@@ -14,6 +14,8 @@ If two deadlines are close, try moving one submission a week earlier and see how
 
 The file works offline. There are no macros or sign-ups. Give collaborators a blank copy so the names and dates you enter stay in your own file.
 
+For advisers, [a 15-minute activity on planning two applications with one referee](advising/) includes a discussion prompt, a paper option and a way to check the schedule.
+
 ## Compare two PhD or postdoc offers
 
 [Download the free Excel worksheet](https://github.com/founden-bot/us-scientist-salaries/raw/refs/heads/main/lab-offers.xlsx)
