@@ -8,10 +8,10 @@ The worksheet is free, with no macros or account. Save your own copy. On a phone
 
 ## 1. Read the notices together · 3 minutes
 
-A student finds two labs at Fred Hutch in Seattle. The latest grant end years in their public records are 2031 for the Rajan Lab and 2029 for the Alvarez Lab. Do either of those dates tell you how long you would be paid?
+A student finds two labs at Fred Hutch in Seattle. The latest end years in their public grant records are 2031 for the Rajan Lab and 2029 for the Alvarez Lab. Do either of those dates tell you how long you would be paid?
 
 * **Rajan Lab.** Its postdoc notice describes an established funded project and pay on the NIH scale. Its graduate section discusses rotations for students in a specific program.
-* **Alvarez Lab.** Its recruitment page welcomes graduate students and postdocs. It leaves salary support unspecified.
+* **Alvarez Lab.** Its recruitment page, last modified in August 2025, welcomes graduate students and postdocs. It leaves salary support unspecified.
 
 One person plays a PhD applicant and the other a postdoc applicant. Each chooses one line that applies to their role and writes one thing they still need to confirm.
 
@@ -20,7 +20,7 @@ One person plays a PhD applicant and the other a postdoc applicant. Each chooses
 
 Neither grant year guarantees a salary through that year. The Rajan notice gives a postdoc evidence of project support, but the length of the appointment still needs checking. Ask “How many months of salary are guaranteed from my start date, and would I need a fellowship?”
 
-For Alvarez, record “funding unconfirmed.” Silence on pay leaves the question open. Ask “Is salary support available for this position, or should I apply with my own funding?”
+For Alvarez, record “funding unconfirmed.” Silence on pay leaves the question open, and the page is more than a year old. Ask “Are you still recruiting, and is salary support available or should I apply with my own funding?”
 
 For either PhD route, check where you apply and which program commits to funding. Ask “Who pays my stipend and tuition, for how many years, and what changes if I switch labs?” A rotation opportunity alone cannot answer that.
 
