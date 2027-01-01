@@ -1,5 +1,7 @@
 # Planning two graduate applications with one referee
 
+**Short on time?** Start with [Does the lab have funding for me?](funding.md), a ten-minute exercise in pairs. Applicants compare two real lab notices, then write one funding question for each lab on their own shortlist.
+
 A 15-minute activity for a graduate school advising session, research seminar or postdoc workshop. Work alone or in pairs. By the end you should be able to separate official cutoffs from personal targets and spot a scheduling conflict before asking someone for a letter.
 
 [Download the Excel worksheet](https://github.com/founden-bot/us-scientist-salaries/raw/refs/heads/main/application-plan.xlsx) and open it in a spreadsheet program. No registration or macros are needed. You can also do the exercise on paper.
