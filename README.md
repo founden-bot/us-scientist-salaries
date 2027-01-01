@@ -2,6 +2,15 @@
 
 > **New (Jan 2027): Verify Active 2028+ NIH/NSF-Funded US Postdoc Labs (979 US Labs, 19 Fields).** Separate 472 verified active 2028+ funded labs (124 actively hiring postdocs) from 138 watch/check-first labs (expiring 2026-2027 grants, 0-1 papers in 2025-2026, or stale websites) at [labweave.co/labs/join/funded-us-labs](https://labweave.co/labs/join/funded-us-labs?utm_source=github&utm_medium=readme&utm_campaign=funded_us_postdoc_jan2027), or download the free 3-lab Excel tracker sample ($9 full 899-lab workbook) at [labweave.co/labs/join/tracker](https://labweave.co/labs/join/tracker?utm_source=github&utm_medium=readme&utm_campaign=funded_us_postdoc_jan2027).
 
+
+## NSF REU Summer 2027 & 2028+ NSF-Funded US Research Groups
+
+![US research groups with active NSF grants running to 2028 or later](charts/jan2027-nsf-groups-chart.png)
+
+- **199 Verified Summer 2027 NSF REU Programs ()**: Closing dates (141 with 2027 deadlines, 9 priority dates), stipends, housing, travel, and eligibility verified from each program's official page on January 1, 2027. Filter by field, state, and closing month or export  deadline calendars free at [labweave.co/labs/join/reu](https://labweave.co/labs/join/reu?utm_source=github&utm_medium=readme&utm_campaign=jan2027_nsf_reu).
+- **10,074 US Research Groups with NSF Grants Running to 2028+ ()**: Principal investigators across 18 fields (Computing 2,304, Materials 1,508, Earth 1,411, Physics 1,063, Chemistry 861, Ecology & Evolution 734, and more), quoting the exact public award summary sentence naming postdocs or graduate students. Browse free by field at [labweave.co/labs/join/nsf-grants](https://labweave.co/labs/join/nsf-grants?utm_source=github&utm_medium=readme&utm_campaign=jan2027_nsf_reu).
+- **Editable Excel Application Tracker**: Combine all 10,074 NSF groups, 199 Summer 2027 REU programs (with auto-calculated letter-request and draft dates), and 1,259 compared US & EU labs in one workbook (free sample,  full workbook) at [labweave.co/labs/join/tracker](https://labweave.co/labs/join/tracker?utm_source=github&utm_medium=readme&utm_campaign=jan2027_nsf_reu).
+
 US employers must state a wage to the Department of Labor when they ask for a work visa (H-1B, H-1B1 or E-3). This dataset reads those filings for research and teaching jobs and gives the middle pay of each job at each employer, from postdoc to full professor and from associate scientist to director.
 
 **Filings of October 2023 to 2026-09-23** · 84,191 filings · 627 employers · middle pay in 2026: postdoc $70,000, assistant professor $100,000, scientist at a company $104,337
