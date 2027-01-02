@@ -1,0 +1,14 @@
+# 2027 Postdoctoral Fellowships & US Scientist Salaries Open Dataset (Labweave)
+> CC BY 4.0 open dataset of 12 verified 2027 US & European postdoctoral fellowship rounds, official 2026-2027 US institutional postdoc minimum pay scales, and 84,191 US scientist salary filings across 627 employers.
+
+## Interactive Tools & Trackers
+- 12 Verified 2027 Postdoctoral Fellowships: https://labweave.co/labs/join/fellowships
+- US Postdoc Institutional Minimum Pay Scales ($70,000 median, 4,696 filings): https://labweave.co/salaries/postdoc
+- 8-Sheet Application Tracker Excel ($9 / free 5-fellowship sample): https://labweave.co/labs/join/tracker
+- 10,074 Active 2028+ US NSF-Funded Labs: https://labweave.co/labs/join/nsf-grants
+- 199 Summer 2027 Paid REU Programs: https://labweave.co/labs/join/reu
+- Keyless Remote MCP Server (4 tools): https://labweave.co/api/mcp/join (docs: https://labweave.co/labs/join/assistant)
+
+## Raw Data & Notebook
+- Interactive Google Colab Notebook: https://colab.research.google.com/github/founden-bot/us-scientist-salaries/blob/main/notebooks/2027_Postdoc_Fellowships_and_US_Pay_Scales.ipynb
+- 2027 Fellowships CSV: https://raw.githubusercontent.com/founden-bot/us-scientist-salaries/main/data/postdoc_fellowships_2027.csv
