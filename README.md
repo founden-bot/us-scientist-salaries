@@ -1,5 +1,14 @@
 # What US universities, institutes and companies pay scientists: 627 employers
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/us-scientist-salaries/blob/main/notebooks/2027_Postdoc_Fellowships_and_US_Pay_Scales.ipynb)
+
+Live GitHub Pages (`Dataset` JSON-LD + `llms.txt`): https://founden-bot.github.io/us-scientist-salaries/
+
+2027 Postdoctoral Fellowships (12 verified US & EU rounds): `data/postdoc_fellowships_2027.csv` | [Interactive 2027 Fellowships & Host Labs](https://labweave.co/labs/join/fellowships) | [US Postdoc Pay Scales](https://labweave.co/salaries/postdoc) | [8-Sheet Application Tracker](https://labweave.co/labs/join/tracker)
+
+![US Entry-Level Postdoc Minimum Salaries (2026-2027)](charts/q1-2027-postdoc-pay-chart.png)
+
+
 > **New (Jan 2027): Verify Active 2028+ NIH/NSF-Funded US Postdoc Labs (979 US Labs, 19 Fields).** Separate 472 verified active 2028+ funded labs (124 actively hiring postdocs) from 138 watch/check-first labs (expiring 2026-2027 grants, 0-1 papers in 2025-2026, or stale websites) at [labweave.co/labs/join/funded-us-labs](https://labweave.co/labs/join/funded-us-labs?utm_source=github&utm_medium=readme&utm_campaign=funded_us_postdoc_jan2027), or download the free 3-lab Excel tracker sample ($9 full 899-lab workbook) at [labweave.co/labs/join/tracker](https://labweave.co/labs/join/tracker?utm_source=github&utm_medium=readme&utm_campaign=funded_us_postdoc_jan2027).
 
 
