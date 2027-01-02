@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset or notebook, please cite it as below."
+title: "2027 Postdoctoral Fellowships, Deadlines, and Published US Postdoc Pay Scales"
+authors:
+  - name: "Labweave"
+    website: "https://labweave.co"
+doi: "10.5281/zenodo.25891750"
+url: "https://labweave.co/salaries/postdoc"
+repository-code: "https://github.com/founden-bot/us-scientist-salaries"
+license: "CC-BY-4.0"
+version: "2027.1"
+date-released: "2027-01-02"
+keywords:
+  - postdoctoral-fellowships
+  - postdoc-salaries
+  - academic-funding
+  - biotech-careers
+  - open-data
