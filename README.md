@@ -154,3 +154,11 @@ Students, postdocs, and advisers can query all **10,074 active 2028+ US NSF-fund
 - **Streamable HTTP MCP endpoint:** `https://labweave.co/api/mcp/join` ([setup guide](https://labweave.co/labs/join/assistant?utm_source=github&utm_medium=readme&utm_campaign=us_labs_mcp))
 - **Keyless JSON search API:** `https://labweave.co/api/labs/join/search?q=neuroscience&state=CA&who=postdoc`
 - **Summer 2027 NSF REUs (CC BY 4.0 JSON):** `https://labweave.co/labs/join/reu/programs.json`
+## Companion Open Datasets & AI Assistant Registries (January 2027)
+
+- **Summer 2027 NSF REU Deadlines (199 Verified Programs, .ics Calendar) & 10,074 Active NSF-Funded US Labs (GitHub Pages):** https://founden-bot.github.io/paid-summer-research-2027/
+- **Interactive Summer 2027 NSF REU Directory:** https://labweave.co/labs/join/reu
+- **10,074 Active US NSF-Funded Research Groups (2028+):** https://labweave.co/labs/join/nsf-grants
+- **Global A2A Registry:** https://www.a2a-registry.org/agent/co.labweave.labweave
+- **IP402 Agent Registry:** https://registry.ip402.xyz/agents/agt_7c4ec43e-c123-4e21-9cca-2182b23c3e86
+- **Permanent Academic DOIs (CC BY 4.0):** Zenodo [`10.5281/zenodo.25886585`](https://doi.org/10.5281/zenodo.25886585) | Figshare [`10.6084/m9.figshare.35536414`](https://doi.org/10.6084/m9.figshare.35536414)
