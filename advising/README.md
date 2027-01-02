@@ -48,3 +48,7 @@ Suppose the referee is away from day 22 through day 35 and the first letter is d
 </details>
 
 Activity and worksheet by Labweave. You may reuse and adapt them with credit under [CC BY 4.0](../LICENSE). The license covers this activity and the blank worksheet. It does not cover material on the sites that the activity links to.
+
+## Q1-Q3 2027 Postdoctoral Fellowships & US Pay Scales (CC BY 4.0)
+
+- **12 verified 2027 US/EU postdoctoral fellowship rounds + importable `.ics` calendar + 17 US institutional postdoc minimum salary scales:** [Open dataset & GitHub Pages](https://founden-bot.github.io/postdoc-fellowships-2027/) | [Zenodo DOI `10.5281/zenodo.25891750`](https://doi.org/10.5281/zenodo.25891750) | [Kaggle CC BY 4.0 mirror](https://www.kaggle.com/datasets/deborahrobertson/2027-postdoc-fellowships-and-us-pay-scales) | [Live filterable table on Labweave](https://labweave.co/labs/join/fellowships)
