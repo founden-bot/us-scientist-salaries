@@ -162,3 +162,8 @@ Students, postdocs, and advisers can query all **10,074 active 2028+ US NSF-fund
 - **Global A2A Registry:** https://www.a2a-registry.org/agent/co.labweave.labweave
 - **IP402 Agent Registry:** https://registry.ip402.xyz/agents/agt_7c4ec43e-c123-4e21-9cca-2182b23c3e86
 - **Permanent Academic DOIs (CC BY 4.0):** Zenodo [`10.5281/zenodo.25886585`](https://doi.org/10.5281/zenodo.25886585) | Figshare [`10.6084/m9.figshare.35536414`](https://doi.org/10.6084/m9.figshare.35536414)
+
+## 2027 Postdoctoral Fellowships & US Postdoc Pay Scales (CC BY 4.0)
+- **Open dataset, CSV & .ics calendar (12 verified 2027 US/EU fellowships + 17 institutional US postdoc pay scales):** https://founden-bot.github.io/postdoc-fellowships-2027/ (Zenodo DOI: https://doi.org/10.5281/zenodo.25891750)
+- **Interactive fellowship & host-lab matcher:** https://labweave.co/labs/join/fellowships
+- **Verify 472 active 2028+ NIH/NSF funded US postdoc labs:** https://labweave.co/labs/join/funded-us-labs
